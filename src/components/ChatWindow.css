@@ -1,0 +1,126 @@
+:root {
+  --primary: #5865F2;
+  --secondary: #4b57d9;
+  --background: #1E1F22;
+  --sidebar: #18191C;
+  --input-bg: #2A2B2F;
+  --text: #777;
+  --text-secondary: #A8A8AD;
+  --border: #3C3F44;
+  --success: #43B581;
+  --hover: #2E3035;
+}
+
+.chatWindow {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.chatWindow--header{
+  height: 60px;
+  border-bottom: 1px solid #777;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chatWindow--headerinfo{
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.chatWindow--avatar{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+.chatWindow--name{
+  font-size: 17px;
+  color:#777;
+}
+.chatWindow--headerbuttons{
+  display: flex;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.chatWindow--btn{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor:pointer;
+  overflow: hidden;
+  transition: all ease 0.3s;
+}
+
+.chatWindow--body{
+  flex: 1;
+  overflow-y: auto;
+  background-color: #777;
+  background-size: cover;
+  background-position: center;
+  background-image: url('https://images.unsplash.com/photo-1533134486753-c833f0ed4866?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8cGFwZWwlMjBkZSUyMHBhcmVkZSUyMGVzY3Vyb3xlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000');
+  padding: 20px 30px;
+}
+
+.chatWindow--body::-webkit-scrollbar{
+  width: 6px;
+  height: 6px;
+}
+
+.chatWindow--body::-webkit-scrollbar-thumb{
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.chatWindow--footer{
+  height: 62px;
+  display: flex;
+  align-items: center;
+}
+
+.chatWindow--pre{
+  display: flex;
+  margin: 0 15px;
+}
+
+.chatWindow--inputarea{
+flex: 1;
+}
+
+.chatWindow--input{
+  width: 100%;
+  height: 40px;
+  border: 0;
+  outline: 0;
+  background-color: var(--hover);
+  border-radius: 20px;
+  font-size: 15px;
+  color: #777;
+  padding-left: 15px;
+}
+
+.chatWindow--pos{
+ display: flex;
+ margin: 0 15px;
+}
+
+.chatWindow--emojiarea {
+  height: 200px;
+  overflow-y: hidden ;
+  transition: all ease 0.3s ;
+}
+
+.EmojiPickerReact {
+  width: auto !important;
+}
+
+.emoji-picker-react .emoji-group::before{
+  background: none;
+}

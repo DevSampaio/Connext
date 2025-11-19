@@ -1,0 +1,89 @@
+:root {
+  --primary: #5865F2;
+  --secondary: #4b57d9;
+  --background: #1E1F22;
+  --sidebar: #18191C;
+  --input-bg: #2A2B2F;
+  --text: #777;
+  --text-secondary: #A8A8AD;
+  --border: #3C3F44;
+  --success: #43B581;
+  --hover: #2E3035;
+}
+
+
+.newChat {
+  width: 35%;
+  max-width: 415px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background-color: #777;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--background);
+  transition: all ease 0.5s;
+}
+
+.newChat--head {
+  display: flex;
+  background-color: var(--background);
+  align-items: center;
+  padding: 60px 15px 15px 15px;
+}
+
+.newChat--backbutton {
+width: 40px;
+height: 40px;
+display: flex;
+justify-content: center;
+align-items: center;
+cursor: pointer;
+}
+
+.newChat--headtitle{
+  font-size: 19px;
+  height: 40px;
+  line-height: 40px;
+  flex: 1;
+  font-weight: bold;
+  color: #777;
+  margin-left: 20px;
+}
+
+.newChat--list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.newChat::-webkit-scrollbar{
+  width: 6px;
+  height: 6px;
+}
+
+.newChat::-webkit-scrollbar-thumb{
+  background-color: rgba(0, 0, 0, 0.2);
+}
+.newChat--item {
+ display: flex;
+ align-items: center;
+ padding: 15px;
+ cursor: pointer;
+}
+
+.newChat--item:hover{
+  background-color: var(--hover);
+}
+
+.newChat--itemavatar {
+ width: 50px;
+ height: 50px;
+ border-radius: 50%;
+ margin-right: 15px;
+}
+
+.newChat--itemname{
+  font-size: 17px;
+  color: black;
+}

@@ -1,0 +1,43 @@
+:root {
+  --primary: #5865F2;
+  --secondary: #4b57d9;
+  --background: #1E1F22;
+  --sidebar: #18191C;
+  --input-bg: #2A2B2F;
+  --text: #777;
+  --text-secondary: #A8A8AD;
+  --border: #3C3F44;
+  --success: #43B581;
+  --hover: #2E3035;
+}
+
+.chatIntro {
+  background-color: var(--background);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  border-bottom: 6px solid #777;
+}
+
+.chatIntro img {
+  width: 250px;
+  height: auto;
+}
+
+.chatIntro h1 {
+  font-size: 32px;
+  color: #777;
+  font-weight: normal;
+  margin-top: 30px;
+}
+
+.chatIntro h2 {
+  font-size: 14px;
+  color: #777;
+  font-weight: normal;
+  margin-top: 20px;
+  line-height: 20px;
+  text-align: center;
+}

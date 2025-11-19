@@ -1,0 +1,79 @@
+:root {
+  --primary: #5865F2;
+  --secondary: #4b57d9;
+  --background: #1E1F22;
+  --sidebar: #18191C;
+  --input-bg: #2A2B2F;
+  --text: #777;
+  --text-secondary: #A8A8AD;
+  --border: #3C3F44;
+  --success: #43B581;
+  --hover: #2E3035;
+}
+
+.chatListItem {
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  height: 70px;
+}
+
+.chatListItem:hover{
+  background-color: var(--border);
+}
+
+.chatListItem.active {
+  background-color: var(--border);
+}
+
+.chatListItem--avatar{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-left: 15px;
+}
+
+.chatListItem--lines{
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: 1px solid var(--background);
+  padding-right: 15px;
+  margin-left: 15px;
+
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.chatListItem--line{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.chatListItem--name{
+  font-size: 17px;
+  color: #777;
+}
+
+.chatListItem--date{
+  font-size: 12px;
+  color: white;
+}
+
+.chatListItem--lastMsg{
+  font-size: 14px;
+  color: #999;
+  display: flex;
+  width: 100%;
+}
+
+.chatListItem--lastMsg p {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  margin: 0;
+}
